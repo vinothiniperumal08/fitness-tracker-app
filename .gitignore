@@ -1,0 +1,27 @@
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+
+# Android build files
+android/.gradle/
+android/build/
+android/app/build/
+
+# IDE files
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+
+# Environment variables
+.env
+.env.local

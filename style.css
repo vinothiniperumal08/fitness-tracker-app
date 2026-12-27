@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    padding: 20px;
+    color: #263238;
+}
+
+.app {
+    max-width: 450px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #16866b;
+    margin-bottom: 5px;
+}
+
+header p, .date {
+    color: #718096;
+    font-size: 12px;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #16866b, #43b99a);
+    padding: 25px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+}
+
+.app h3 {
+    margin: 20px 0 12px;
+}
+
+.dashboard {
+    display: grid;
+    gap: 12px;
+}
+
+.card, .form-card, .history, .weekly {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card span {
+    color: #16866b;
+    font-weight: bold;
+}
+
+.card h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.card p {
+    color: #718096;
+    font-size: 12px;
+}
+
+.progress {
+    height: 9px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    width: 0%;
+    background: #20a581;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+label {
+    display: block;
+    margin: 13px 0 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9e2e8;
+    border-radius: 9px;
+    font-size: 15px;
+    background: white;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: #16866b;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.workout-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.workout-item strong {
+    color: #16866b;
+}
+
+.workout-item p {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #718096;
+}
+
+.empty {
+    color: #888;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.day-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.day-row span:last-child {
+    color: #16866b;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    font-size: 12px;
+    color: #718096;
+}
